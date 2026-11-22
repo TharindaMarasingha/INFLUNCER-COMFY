@@ -1,0 +1,14 @@
+Civicomfy | https://github.com/MoonGoblinDev/Civicomfy.git | c487ce1204c6a57f6fefbbd49854dc44992a4bde
+ComfyUI-ConditioningKrea2Rebalance | https://github.com/nova452/ComfyUI-ConditioningKrea2Rebalance | 53c147c72c2fbd9444765af87118caee81a26d01
+ComfyUI-KJNodes | https://github.com/kijai/ComfyUI-KJNodes.git | 17476bd339e094722706708171d30e22143c088e
+ComfyUI-Manager | https://github.com/ltdrdata/ComfyUI-Manager.git | 98e6c4049f2ffeb7faa334f6433a8dadab0060af
+ComfyUI-Pixaroma | https://github.com/pixaroma/ComfyUI-Pixaroma | f389185cc469a0b6cfaadd5eb3aef55f7c6d6383
+ComfyUI-RunpodDirect | https://github.com/MadiatorLabs/ComfyUI-RunpodDirect.git | 3211eb07bfcb3ca769ce9e6eefa0af5aacc17693
+comfyui-impact-pack | registry | 9.3
+comfyui-impact-subpack | registry | 1.3.5
+comfyui-krea2-conditioning | registry | 1.0.2
+comfyui-promptchain | registry | 0.1.13
+comfyui_tinyterranodes | registry | 2.0.11
+crt-nodes | registry | 2.24.0
+rgthree-comfy | https://github.com/rgthree/rgthree-comfy | bc48c6aaeca87bedbc14245d89f9bc6be37a630e
+seedvr2_videoupscaler | registry | 2.5.24

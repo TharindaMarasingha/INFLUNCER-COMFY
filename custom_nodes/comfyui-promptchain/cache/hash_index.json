@@ -1,0 +1,15 @@
+{
+  "by_hash": {
+    "1a4cf46d1a179229": {
+      "filepath": "/workspace/runpod-slim/ComfyUI/models/diffusion_models/Finecorn_V6.1_BF16.safetensors",
+      "filename": "Finecorn_V6.1_BF16.safetensors",
+      "architecture": "unknown",
+      "mtime": 1795347363.1553874,
+      "size": 26285386032
+    }
+  },
+  "by_path": {
+    "/workspace/runpod-slim/ComfyUI/models/diffusion_models/Finecorn_V6.1_BF16.safetensors": "1a4cf46d1a179229"
+  },
+  "scanned_at": 1795353726
+}

@@ -1,0 +1,13 @@
+{
+  "model_id": "BAAI/bge-small-en-v1.5",
+  "embed_dim": 384,
+  "schema_version": 3,
+  "fingerprint": [
+    14877,
+    14852,
+    594080,
+    141,
+    1912
+  ],
+  "rowcount": 14852
+}
